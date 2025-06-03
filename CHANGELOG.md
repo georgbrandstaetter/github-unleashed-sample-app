@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.0](https://github.com/georgbrandstaetter/github-unleashed-sample-app/compare/v0.0.1...v0.1.0) (2025-06-03)
+
+
+### Features
+
+* add greeting feature ([0d2d145](https://github.com/georgbrandstaetter/github-unleashed-sample-app/commit/0d2d145562b4fc35941ba4b8df6d01f81482bbf6))
+
+
+### Bug Fixes
+
+* i fixed it! ([6fac829](https://github.com/georgbrandstaetter/github-unleashed-sample-app/commit/6fac82954429a6665e5402d329305ee7afd50b34))
+
 ## 0.0.1 (2025-06-03)
 
 
